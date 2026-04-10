@@ -1,0 +1,5 @@
+45.0,Fruit.Banana
+30.0,Vegitable.Tomato
+34.0,Vegitables.Cucmber
+450.0,Fuel.LPG Cylinder
+245.0,Flour.Wheat Flour
